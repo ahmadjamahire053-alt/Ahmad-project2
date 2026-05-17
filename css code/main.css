@@ -1,0 +1,273 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    color: #777;
+    margin: 0px;
+    padding: 0px;
+}
+/* to all css code */
+*{
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+    text-decoration: none;
+    list-style: none;
+}
+button {
+    cursor: pointer;
+}
+/* css to the header section */
+.header{
+    width: 100%;
+    height: auto;
+    background: #1B0091;
+    background: linear-gradient(180deg,rgba(27, 0, 145, 1) 0%, rgb(45, 108, 216) 0%);
+    text-align: center;
+    padding: 70px 0px;
+    padding-bottom: 100px;
+}
+.header .text-header h2{
+    color: #fff;
+    font-size: 40px;
+}
+.header .text-header p{
+    color: #b9b5b5;
+    margin-bottom: 35px;
+    font-size: 20px;
+}
+.header .buttons .left-one{
+    width: 170px;
+    height: auto;
+    background-color: #1b3de8;
+    color: #fff;
+    padding: 9px 0px;
+    border-radius: 4px;
+    border: 1px solid #1b3de8;
+    font-size: 15px;
+    margin-right: 5px;
+}
+.header .buttons .right-one{
+    width: 170px;
+    height: auto;
+    background-color: #fff;
+    color: #1b3de8;
+    padding: 9px 0px;
+    border-radius: 4px;
+    border: 1px solid #fff;
+    font-size: 15px;
+}
+.header .buttons .left-one:hover,
+.contact .parts .left-part button:hover{
+    width: 170px;
+    height: auto;
+    background-color: #fff;
+    color: #1b3de8;
+    padding: 9px 0px;
+    border-radius: 4px;
+    border: 1px solid #fff;
+    font-size: 15px;
+    margin-right: 5px;
+}
+.header .buttons .right-one:hover{
+    width: 170px;
+    height: auto;
+    background-color: #1b3de8;
+    color: #fff;
+    padding: 9px 0px;
+    border-radius: 4px;
+    border: 1px solid #1b3de8;
+    font-size: 15px;
+}
+/* css to the about section */
+.about{
+    width: 100%;
+    height: auto;
+    padding: 15px 30px;
+    background-color: #ffffff;
+}
+.about .title h2{
+    text-align: center;
+    color: #212e2e;
+    font-size: 40px;
+}
+.about .text-about{
+    display: flex;
+}
+.about .text-about img{
+    width: 500px;
+    height: 300px;
+    margin-left: 60px;
+    margin-right: 50px;
+}
+.about .text-about .pargraph{
+    width: 500px;
+    height: auto;
+    padding-top: 50px;
+}
+.about .text-about .pargraph .p-1{
+    font-size: 20px;
+    color: #585858;
+}
+.about .text-about .pargraph .p-2{
+    color: #585858;
+}
+/* css to the service section */
+.services{
+    width: 100%;
+    height: auto;
+    background-color: #b7b1b1;
+    padding: 15px 120px;
+}
+.services .title{
+    color: #212e2e;
+    font-size: 40px;
+    text-align: center;
+}
+.services .cards{
+    display: flex;
+    text-align: center;
+    gap: 30px;
+}
+.services .cards .first-card,
+.services .cards .second-card,
+.services .cards .third-card{
+    width: 400px;
+    height: auto;
+    background-color: #fff;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+.services .cards .first-card img,
+.services .cards .second-card img,
+.services .cards .third-card img
+{
+    width: 200px;
+    height: 120px;
+}
+.services .cards .second-card img{
+    width: 100px;
+    height: 70px;
+    margin-bottom: 10px;
+    margin-top: 40px;
+}
+.services .cards .first-card img{
+    margin-top: 25px;
+    margin-bottom: -25px;
+}
+.services .cards .first-card h3,
+.services .cards .second-card h3,
+.services .cards .third-card h3{
+    color: #212e2e;
+    font-size: 20px;
+}
+/* reaction */
+
+
+/* css to the protfolio section */
+.protfolio{
+    padding: 15px 130px;
+    width: 100%;
+    height: auto;
+    background-color: #fff;
+}
+.protfolio .the-projects nav ul{
+    display: flex;
+    text-align: center;
+    gap: 30px;
+}
+.protfolio .title{
+    text-align: center;
+    color: #212e2e;
+    font-size: 40px;
+}
+.protfolio .the-projects .project-1 img,
+.protfolio .the-projects .project-2 img,
+.protfolio .the-projects .project-3 img,
+.protfolio .the-projects .project-4 img{
+    width: 300px;
+    height: 300px;
+    margin-bottom: 15px;
+}
+.protfolio .the-projects .project-1 h4,
+.protfolio .the-projects .project-2 h4,
+.protfolio .the-projects .project-3 h4,
+.protfolio .the-projects .project-4 h4{
+    color: #212e2e;
+    font-size: 25px;
+}
+/* reaction */
+
+/* css to the contact section */
+.contact{
+    background-color: #2f2d2d;
+    padding: 15px 60px;
+    width: 100%;
+    height: auto;
+}
+.contact .parts{
+    display: flex;
+}
+.contact .title h2{
+    text-align: left;
+    color: #fff;
+    font-size: 40px;
+}
+.contact .title p{
+    text-align: left;
+    color: #fff;
+    font-size: 30px;
+}
+.contact .left-part{
+    width: 50%;
+    height: auto;
+    display: grid;
+    gap: 20px;
+}
+.contact .left-part input{
+    height: 50px;
+    width: 90%;
+    border-radius: 5px;
+    border: 1px solid #fff;
+    padding: 3px 10px;
+}
+.contact .left-part .message{
+    height: 100px;
+    padding-bottom: 60px;
+}
+.contact .parts .left-part button{
+    width: 170px;
+    height: auto;
+    background-color: #1b3de8;
+    color: #fff;
+    padding: 9px 0px;
+    border-radius: 4px;
+    border: 1px solid #1b3de8;
+    font-size: 15px;
+    margin-right: 5px;
+}
+.contact .parts .right-part{
+    width: 50%;
+    height: 260px;    
+    display: flex;
+    justify-content: end;
+    margin-right: 300px;
+}
+.contact .r.parts .right-part .informations{
+    display: grid;
+}
+.contact .parts .right-part hr{
+    margin: 0px;
+    margin-right: 20px;
+}
+.contact .parts .right-part .informations .email,
+.information{
+    display: flex;
+    color: #fff;
+    font-size: 20px;
+}
+.contact .parts .right-part .informations .email img,
+.information img{
+    margin-right: 10px;
+}
+
+
